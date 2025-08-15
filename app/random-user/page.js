@@ -34,8 +34,8 @@ export default async function RandomUserPage() {
           <div style={{ color: "#444" }}>{email}</div>
         </div>
       </section>
-      <section>
-        <div style={{ marginTop: 20 }}>
+      <section style={{ marginTop: 20 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
           <a
             href="/random-user"
             style={{
@@ -49,8 +49,6 @@ export default async function RandomUserPage() {
           >
             Refresh
           </a>
-        </div>
-        <div style={{ marginTop: 20 }}>
           <a
             href="/"
             style={{
